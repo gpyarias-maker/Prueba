@@ -5,6 +5,9 @@ CREATE TABLE productos (
     producto VARCHAR(150), 
     activo BOOLEAN NOT NULL DEFAULT TRUE
 );
+
+
+
 INSERT INTO productos (nombre, precio, activo) VALUES 
 ('Mouse Óptico Inalámbrico', 19.99,'Electrónico', TRUE),
 ('Monitor Gamer 24"', 185.00,'Electrónico', TRUE),
